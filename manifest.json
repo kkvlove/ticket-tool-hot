@@ -1,12 +1,12 @@
 {
-  "version": "8.4.7",
-  "url": "https://kkvlove.github.io/ticket-tool-hot/patch-8.4.7.js",
-  "sha256": "7f787a779c29874e23aa4934d5cec558d8283d217ecd4fcd113c7f432d70e809",
+  "version": "8.4.8",
+  "url": "https://kkvlove.github.io/ticket-tool-hot/patch-8.4.8.js",
+  "sha256": "13a9592f9677d3c202a8559afc55cea14ea4bfa0057f149da9deafeced6ede84",
   "hot": {
-    "version": "8.4.7",
-    "url": "https://kkvlove.github.io/ticket-tool-hot/patch-8.4.7.js",
-    "sha256": "7f787a779c29874e23aa4934d5cec558d8283d217ecd4fcd113c7f432d70e809",
-    "size": 1943
+    "version": "8.4.8",
+    "url": "https://kkvlove.github.io/ticket-tool-hot/patch-8.4.8.js",
+    "sha256": "13a9592f9677d3c202a8559afc55cea14ea4bfa0057f149da9deafeced6ede84",
+    "size": 3983
   },
   "desktop": {
     "version": "8.1.3",
