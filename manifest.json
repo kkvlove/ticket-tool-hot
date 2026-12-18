@@ -1,13 +1,13 @@
 {
-  "version": "9.0.1",
-  "url": "https://kkvlove.github.io/ticket-tool-hot/patch-9.0.1.js",
-  "sha256": "b2e58487e7e418f76f47f8a567d99db5a038fdfbe36bf6ae1230c24c11396116",
+  "version": "9.0.2",
+  "url": "https://kkvlove.github.io/ticket-tool-hot/patch-9.0.2.js",
+  "sha256": "4ce286b57103601edeb6b99f6e67488201c6d3ee19156dd2b8652d0a45661734",
   "hot": {
-    "version": "9.0.1",
-    "url": "https://kkvlove.github.io/ticket-tool-hot/patch-9.0.1.js",
-    "sha256": "b2e58487e7e418f76f47f8a567d99db5a038fdfbe36bf6ae1230c24c11396116",
-    "size": 1707,
-    "sig": "d/k03nsR6Cvj8LUdyMJlPLaVCs1d6v0tthwSYQAyuotPA14p3PkvgGLXnwaP70KhbEfb77g6QCYh9Q9WFGyOCw=="
+    "version": "9.0.2",
+    "url": "https://kkvlove.github.io/ticket-tool-hot/patch-9.0.2.js",
+    "sha256": "4ce286b57103601edeb6b99f6e67488201c6d3ee19156dd2b8652d0a45661734",
+    "size": 1749,
+    "sig": "yd8aegwf24Xvti3TAn6xUzOqIOJtas4cd3tqRasj22bRecuc1iKgwR3dNXTxZyU2Zm/YVuPRWhK1OpZueAAtBA=="
   },
   "desktop": {
     "version": "8.1.3",
@@ -25,8 +25,8 @@
     "hotBundleMaxBytes": 2000000
   },
   "license": {
-    "serverUrl": "https://license.example.com",
-    "licenseEnforce": false,
+    "serverUrl": "https://ticket-license-feedback.yundianmiao.workers.dev",
+    "licenseEnforce": true,
     "offlineGraceDays": 7,
     "watermarkId": "TM-PKG-900-OWNER",
     "heartbeatMs": 60000
