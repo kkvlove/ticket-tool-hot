@@ -1,13 +1,13 @@
 {
-  "version": "9.0.0",
-  "url": "https://kkvlove.github.io/ticket-tool-hot/patch-9.0.0.js",
-  "sha256": "f38a183028627c4b163309873fd9f517580e2b4c80701b4a15507739d2d59113",
+  "version": "9.0.1",
+  "url": "https://kkvlove.github.io/ticket-tool-hot/patch-9.0.1.js",
+  "sha256": "b2e58487e7e418f76f47f8a567d99db5a038fdfbe36bf6ae1230c24c11396116",
   "hot": {
-    "version": "9.0.0",
-    "url": "https://kkvlove.github.io/ticket-tool-hot/patch-9.0.0.js",
-    "sha256": "f38a183028627c4b163309873fd9f517580e2b4c80701b4a15507739d2d59113",
-    "size": 1776,
-    "sig": "y88UalV/tGvbGz7zrKOorQIUgjz/JFiQjI77XzezR9uj389WYKZfWbIraXCnz/+Ea+G3xmX/HzJIJ3ACFDRqCg=="
+    "version": "9.0.1",
+    "url": "https://kkvlove.github.io/ticket-tool-hot/patch-9.0.1.js",
+    "sha256": "b2e58487e7e418f76f47f8a567d99db5a038fdfbe36bf6ae1230c24c11396116",
+    "size": 1707,
+    "sig": "d/k03nsR6Cvj8LUdyMJlPLaVCs1d6v0tthwSYQAyuotPA14p3PkvgGLXnwaP70KhbEfb77g6QCYh9Q9WFGyOCw=="
   },
   "desktop": {
     "version": "8.1.3",
